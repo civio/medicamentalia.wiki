@@ -16,8 +16,9 @@ We use our [fork](https://github.com/civio/world-atlas) of Mike Bostock's [World
 To create an image sequence ...
 We need to set a white background instead of a transparent one in all .png files.
 So we do that with [Imagemagick](https://www.imagemagick.org/script/index.php): 
-   $ brew install imagemagick
-   $ convert map-polio-frame-*.png -background white -alpha remove map-polio-frame-white-*.png
+
+    $ brew install imagemagick
+    $ convert map-polio-frame-*.png -background white -alpha remove map-polio-frame-white-*.png
 
 ### Generate a video from image sequence
 
