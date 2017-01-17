@@ -9,4 +9,6 @@
 ### Generate a video from image sequence
 
 We use [ffmpeg](http://ffmpeg.org/) to generate a video from our image sequence.
-To install ffmpeg: `brew install ffmpeg`
+To install ffmpeg: 
+
+    $ brew install ffmpeg
