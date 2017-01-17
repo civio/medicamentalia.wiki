@@ -9,13 +9,16 @@ We use our [fork](https://github.com/civio/world-atlas) of Mike Bostock's [World
 
 ### Set Polio cases position at the map
 
-
+We use `VaccineMap` script to different tasks: 
+- Generate a .csv cases position & times list with the setting `vaccine_map.getData = true`
+- Preview the map animation using the generated .csv file
+- Generate a sequence of images for each frame in the amination with the setting `vaccine_map.getPictureSequence = true`
 
 ### Get map animation as an image sequence
 
-To create an image sequence ...
+Using the setting `vaccine_map.getPictureSequence = true` we can download a sequence of .png files with each frame of the animation.
 
-We need to set a white background instead of a transparent one in all .png files.
+We need to set a white background instead of a transparent one in each generated .png file.
 So we do that with [Imagemagick](https://www.imagemagick.org/script/index.php): 
 
     $ brew install imagemagick
